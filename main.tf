@@ -19,12 +19,12 @@ module "network" {
 module "linux_vm" {
   source = "./modules/linux_vm"
 
-  vm_name                  = var.vm_name
-  vm_size                  = var.vm_size
-  resource_group_name      = azurerm_resource_group.this.name
-  location                 = azurerm_resource_group.this.location
-  subnet_id                = module.network.subnet_id
-  admin_username           = var.admin_username
-  admin_ssh_public_key     = var.admin_ssh_public_key
-  tags                     = var.tags
+  vm_name              = var.vm_name
+  vm_size              = var.vm_size
+  resource_group_name  = azurerm_resource_group.this.name
+  location             = azurerm_resource_group.this.location
+  subnet_id            = module.network.subnet_id
+  admin_username       = var.admin_username
+  admin_ssh_public_key = var.admin_ssh_public_key
+  tags                 = var.tags
 }
